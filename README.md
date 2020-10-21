@@ -1,4 +1,4 @@
-# RimWorld-Colonist-Work-Optimizer
+# RimWorld Colonist Work Optimizer
 Computes and displays information about a RimWorld colony and its colonists to aid in selecting appropriate work priorities.
 
 Created for use with RimWorld, but also as practice for complex control binding in Windows Forms.
