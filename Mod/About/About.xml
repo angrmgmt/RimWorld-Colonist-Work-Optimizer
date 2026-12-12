@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Colonist Work Optimizer</name>
+  <author>angrmgmt</author>
+  <packageId>angrmgmt.colonistworkoptimizer</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Preview skill-based work priorities with dedicated cleaning and hauling coverage.</description>
+</ModMetaData>

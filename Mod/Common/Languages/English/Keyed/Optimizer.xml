@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CWO_Generate>Generate preview</CWO_Generate>
+  <CWO_Apply>Apply preview</CWO_Apply>
+  <CWO_Intro>Recommendations favor skilled workers and designate cleaners and haulers. They do not measure actual work, dirt, or travel time.</CWO_Intro>
+  <CWO_Empty>Generate a preview to see suggested changes.</CWO_Empty>
+  <CWO_NoChanges>No priority changes are suggested.</CWO_NoChanges>
+  <CWO_NoMap>No active colony map is available.</CWO_NoMap>
+  <CWO_WorkTabBlocked>Work Tab is active. Applying is disabled to protect its detailed priorities and schedules.</CWO_WorkTabBlocked>
+  <CWO_ManualRequired>Enable manual priorities in the Work tab before applying.</CWO_ManualRequired>
+  <CWO_Stale>The colony or priorities changed. Generate a new preview before applying.</CWO_Stale>
+  <CWO_Applied>Work priority recommendations applied.</CWO_Applied>
+  <CWO_Skill>Best available skill and passion</CWO_Skill>
+  <CWO_Clean>Cleaning coverage</CWO_Clean>
+  <CWO_Haul>Hauling coverage</CWO_Haul>
+  <CWO_MaintenanceWarning>No analyzed colonist can clean or haul; full maintenance coverage is not possible.</CWO_MaintenanceWarning>
+  <CWO_SkippedWorkers>{0} colonist(s) could not be analyzed because their skills or work settings are unavailable.</CWO_SkippedWorkers>
+  <CWO_NoColonists>No colonists could be analyzed on this map.</CWO_NoColonists>
+  <CWO_Archetypes>Archetypes</CWO_Archetypes>
+  <CWO_NoArchetype>No qualified archetype</CWO_NoArchetype>
+  <CWO_Priorities>Priority changes</CWO_Priorities>
+  <CWO_CardNoChanges>No priority changes</CWO_CardNoChanges>
+  <CWO_RoleBasicTip>{0}: passion-adjusted score {1}. A score of at least 10 qualifies for this general archetype.</CWO_RoleBasicTip>
+  <CWO_RoleWorkSpecialistTip>{0}: passion-adjusted work score {1}. Specialists score at least 10 and are within 2 points of the best capable colonist.</CWO_RoleWorkSpecialistTip>
+  <CWO_RoleSkillSpecialistTip>{0}: passion-adjusted skill score {1}. Specialists score at least 10 and at least 90% of the best capable colonist.</CWO_RoleSkillSpecialistTip>
+  <CWO_SkillTip>Best available score: {0}. The score averages relevant skill levels multiplied by 1 plus 0.25 per passion level; ties are broken by colonist ID.</CWO_SkillTip>
+  <CWO_MaintenanceTip>The optimizer prefers less-specialized capable colonists and separates cleaning and hauling when possible. Priority 1 does not guarantee that the work is completed.</CWO_MaintenanceTip>
+  <CWO_Role_Worker>Worker</CWO_Role_Worker>
+  <CWO_Role_Builder>Builder</CWO_Role_Builder>
+  <CWO_Role_Miner>Miner</CWO_Role_Miner>
+  <CWO_Role_Crafter>Crafter</CWO_Role_Crafter>
+  <CWO_Role_Farmer>Farmer</CWO_Role_Farmer>
+  <CWO_Role_Logger>Logger</CWO_Role_Logger>
+  <CWO_Role_Tamer>Tamer</CWO_Role_Tamer>
+  <CWO_Role_Hunter>Hunter</CWO_Role_Hunter>
+  <CWO_Role_Chef>Chef</CWO_Role_Chef>
+  <CWO_Role_Doctor>Doctor</CWO_Role_Doctor>
+  <CWO_Role_Researcher>Researcher</CWO_Role_Researcher>
+  <CWO_Role_Artist>Artist</CWO_Role_Artist>
+  <CWO_Role_Manager>Manager</CWO_Role_Manager>
+  <CWO_Role_Warden>Warden</CWO_Role_Warden>
+  <CWO_Role_Fisher>Fisher</CWO_Role_Fisher>
+  <CWO_Role_Soldier>Soldier</CWO_Role_Soldier>
+  <CWO_Role_Gunner>Gunner</CWO_Role_Gunner>
+  <CWO_Role_Bruiser>Bruiser</CWO_Role_Bruiser>
+  <CWO_Role_Socialite>Socialite</CWO_Role_Socialite>
+  <CWO_Role_Trader>Trader</CWO_Role_Trader>
+</LanguageData>
