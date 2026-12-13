@@ -5,19 +5,53 @@ VisualStudioVersion = 16.0.30503.244
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RimWorld Colonist Work Optimizer", "RimWorld Colonist Work Optimizer\RimWorld Colonist Work Optimizer.csproj", "{D9342B25-70F6-47B0-A6FF-E352E4B30882}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Mod", "Mod", "{4721CDBE-9835-733F-D50B-18F505229922}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Source", "Source", "{29E67D56-263E-59BA-5786-B659C90BAD8C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColonistWorkOptimizer", "Mod\Source\ColonistWorkOptimizer.csproj", "{5A428118-FA95-41DD-9229-851F99598506}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
 		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Debug|x64.Build.0 = Debug|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Debug|x86.Build.0 = Debug|Any CPU
 		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Release|x64.ActiveCfg = Release|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Release|x64.Build.0 = Release|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Release|x86.ActiveCfg = Release|Any CPU
+		{D9342B25-70F6-47B0-A6FF-E352E4B30882}.Release|x86.Build.0 = Release|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Debug|x64.Build.0 = Debug|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Debug|x86.Build.0 = Debug|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Release|x64.ActiveCfg = Release|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Release|x64.Build.0 = Release|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Release|x86.ActiveCfg = Release|Any CPU
+		{5A428118-FA95-41DD-9229-851F99598506}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{29E67D56-263E-59BA-5786-B659C90BAD8C} = {4721CDBE-9835-733F-D50B-18F505229922}
+		{5A428118-FA95-41DD-9229-851F99598506} = {29E67D56-263E-59BA-5786-B659C90BAD8C}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {5F78967F-F678-40ED-BE53-337BD85565A2}
